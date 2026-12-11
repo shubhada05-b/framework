@@ -1,0 +1,67 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e7]:
+      - text: 
+      - generic [ref=f1e8]:
+        - link "" [ref=f1e9] [cursor=pointer]:
+          - /url: "#"
+        - link "" [ref=f1e11] [cursor=pointer]:
+          - /url: "#"
+        - link "" [ref=f1e13] [cursor=pointer]:
+          - /url: "#"
+        - link "" [ref=f1e15] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=f1e17]:
+    - generic [ref=f1e18]:
+      - heading "We Make Your Shopping Simple" [level=3]
+      - heading [level=1] [ref=f1e19]:
+        - text: Practice Website for
+        - emphasis [ref=f1e20]: Rahul Shetty Academy
+        - text: Students
+      - link "Register" [ref=f1e21] [cursor=pointer]:
+        - /url: "#/auth/register"
+    - generic [ref=f1e23]:
+      - paragraph [ref=f1e24]:
+        - generic [ref=f1e25]: Register to sign in with your personal account
+      - generic [ref=f1e26]:
+        - heading "Log in" [level=1] [ref=f1e27]
+        - generic [ref=f1e28]:
+          - generic [ref=f1e29]:
+            - generic [ref=f1e30]: Email
+            - textbox "email@example.com" [ref=f1e31]: jegow99556@flosek.com
+          - generic [ref=f1e32]:
+            - generic [ref=f1e33]: Password
+            - textbox "enter your passsword" [ref=f1e34]: Test@123
+          - button "Login" [active] [ref=f1e35] [cursor=pointer]
+        - link "Forgot password?" [ref=f1e36] [cursor=pointer]:
+          - /url: "#/auth/password-new"
+        - paragraph [ref=f1e37] [cursor=pointer]: Don't have an account? Register here
+  - generic [ref=f1e38]:
+    - heading "Why People Choose Us?" [level=1] [ref=f1e41]
+    - generic [ref=f1e42]:
+      - generic [ref=f1e43]:
+        - generic [ref=f1e44]: 
+        - generic [ref=f1e46]:
+          - heading "3546540" [level=1]
+          - paragraph [ref=f1e47]: Successfull Orders
+      - generic [ref=f1e48]:
+        - generic [ref=f1e49]: 
+        - generic [ref=f1e51]:
+          - heading "37653" [level=1]
+          - paragraph [ref=f1e52]: Customers
+      - generic [ref=f1e53]:
+        - generic [ref=f1e54]: 
+        - generic [ref=f1e56]:
+          - heading "3243" [level=1]
+          - paragraph [ref=f1e57]: Sellers
+    - generic [ref=f1e58]:
+      - generic [ref=f1e59]:
+        - generic [ref=f1e60]: 
+        - generic [ref=f1e62]:
+          - heading "4500+" [level=1]
+          - paragraph [ref=f1e63]: Daily Orders
+      - generic [ref=f1e64]:
+        - generic [ref=f1e65]: 
+        - generic [ref=f1e67]:
+          - heading "500+" [level=1]
+          - paragraph [ref=f1e68]: Daily New Customer Joining

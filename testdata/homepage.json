@@ -1,0 +1,9 @@
+{
+    "url":"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+    "user" :"Admin",
+    "pass" :"admin123",
+    "error" :"Invalid credentials",
+    "invalidepass" : "admin1235"
+    }
+
+

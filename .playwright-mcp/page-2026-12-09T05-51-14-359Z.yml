@@ -1,0 +1,32 @@
+- generic [ref=e205]:
+  - navigation [ref=e207]:
+    - generic [ref=e209]:
+      - link "Automation Automation Practice":
+        - /url: ""
+        - generic [ref=e210] [cursor=pointer]:
+          - heading "Automation" [level=3] [ref=e211]
+          - paragraph [ref=e212]: Automation Practice
+    - text: 
+    - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e213] [cursor=pointer]:
+      - /url: https://rahulshettyacademy.com/hyd-qa-summit
+    - list [ref=e214]:
+      - listitem [ref=e215] [cursor=pointer]:
+        - button " HOME" [ref=e216]:
+          - generic [ref=e217]: 
+          - text: HOME
+      - listitem
+      - listitem [ref=e218] [cursor=pointer]:
+        - button " ORDERS" [ref=e219]:
+          - generic [ref=e220]: 
+          - text: ORDERS
+      - listitem [ref=e221] [cursor=pointer]:
+        - button " Cart" [ref=e222]:
+          - generic [ref=e223]: 
+          - text: Cart
+      - listitem [ref=e224] [cursor=pointer]:
+        - button "Sign Out" [ref=e225]:
+          - generic [aria-hidden] [ref=e226]: 
+          - text: Sign Out
+  - generic [ref=e228]:
+    - heading "My Cart" [level=1] [ref=e229]
+    - button "Continue Shopping❯" [ref=e230] [cursor=pointer]
